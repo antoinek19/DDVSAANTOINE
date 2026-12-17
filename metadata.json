@@ -1,0 +1,6 @@
+{
+  "name": "ChronoDDVSA",
+  "description": "Chronomètre multi-tâches Lean / logistique pour observations terrain, analyses DDVSA et export CSV Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
